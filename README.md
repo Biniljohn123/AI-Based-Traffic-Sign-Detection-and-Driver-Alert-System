@@ -1,66 +1,48 @@
-# AI-Based-Traffic-Sign-Detection-and-Driver-Alert-System
-Project Overview
+# 🚗 AI-Based Traffic Sign Detection and Driver Alert System
 
-This project is designed to detect traffic signs in real time using a webcam and provide audio alerts to help drivers recognize road signs while driving.
+## 📌 **Project Overview**
+This project detects traffic signs in real time using a webcam and provides audio alerts to help drivers recognize road signs.
 
-Features
+## ✨ **Key Features**
+- 🔍 Real-time traffic sign detection.
+- 🚦 Detection of 10 traffic sign classes.
+- 🤖 YOLOv8-based object detection.
+- 🔊 Voice alerts for detected traffic signs.
+- 🖥️ Streamlit interface.
 
-Real-time traffic sign detection using a webcam.
+## 🛠️ **Technologies Used**
+- Python
+- YOLOv8
+- OpenCV
+- Streamlit
+- PyTorch
+- pyttsx3
+- Roboflow
 
-Detection of 10 traffic sign classes.
+## 🧠 **Model Development**
+- Trained and evaluated YOLOv8 and YOLOv11.
+- Compared model performance using evaluation metrics.
+- Selected YOLOv8 as the final model.
 
-YOLOv8-based object detection.
+## ⚙️ **System Workflow**
+1. Capture video using a webcam.
+2. Process frames using OpenCV.
+3. Detect traffic signs using YOLOv8.
+4. Display detection results.
+5. Provide audio alerts.
 
-Voice alerts for detected traffic signs.
+## 🔒 **Privacy**
+- Webcam frames are processed in memory.
+- No video recordings are stored.
 
-Streamlit interface for displaying detection results.
+## ✅ **Project Status**
+**Completed**
 
-Technologies Used
+## 👥 **Team Members**
+- Binil John
+- Anisha Chaudhary
+- Karishma Shaik
+- Harmanjit
 
-Python
-
-YOLOv8
-
-OpenCV
-
-Streamlit
-
-PyTorch
-
-pyttsx3
-
-Roboflow
-
-Model Development
-
-YOLOv8 and YOLOv11 were trained and evaluated using the same dataset. Based on the performance comparison, YOLOv8 was selected as the final model.
-
-System Workflow
-
-Capture video through a webcam.
-
-Process frames using OpenCV.
-
-Detect traffic signs using YOLOv8.
-
-Display detection results.
-
-Provide audio alerts.
-
-Privacy
-
-The system processes webcam frames in memory and does not store video recordings.
-
-Project Status
-
-Completed.
-
-Team Members
-
-Binil John
-
-Anisha Chaudhary
-
-Karishma Shaik
-
-Harmanjit
+## 🔗 **GitHub Repository**
+[View Project Repository](https://github.com/Biniljohn123/AI-Based-Traffic-Sign-Detection-and-Driver-Alert-System)
